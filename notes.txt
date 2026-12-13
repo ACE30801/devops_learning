@@ -1,2 +1,3 @@
 "changing a file content" 
 "trying other commands" 
+"add a branch with git switch"  
