@@ -1,1 +1,2 @@
-"practicing git commands" 
+"changing a file content" 
+"trying other commands" 
